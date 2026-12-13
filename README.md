@@ -27,3 +27,4 @@ Finding 2: http://fakebank.thm/bank-transfer
 ---
 ## 3. Summary / Notes
 This exercise demonstrates that how minor operational mistakes can leak sensitive information (like admin page , account information )  which highlights the importance of proper access controls and secure configurations 
+It also helped me to learn that how attackers attack on any website and how they extract sensitive data ..
