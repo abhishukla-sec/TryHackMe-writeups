@@ -36,5 +36,7 @@ ________________________________________________________________________________
 - **Difficulty:** Easy 
 - **Date Completed**:13/12/2026
 - **Room Link**: https://tryhackme.com/room/defensivesecurityintroexp?utm_campaign=social_share&utm_medium=social&utm_content=room&utm_source=copy&share_date=2026-12-13&sharerId=6b1e4d27a5fbef54d045433d
+
+
 **Incident Handling & Mitigation**
 **Action Taken:** Analyzed server logs to identify the source IP addresses of the three attacks, tracked the most recent intrusion, and enabled necessary firewall and security configurations to mitigate the threat.
